@@ -1,0 +1,8 @@
+#!/bin/sh
+
+while ! pgrep rild > /dev/null; do
+        echo "Waiting for rild"
+        sleep 1
+done
+
+exit 0
